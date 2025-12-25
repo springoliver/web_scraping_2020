@@ -1,0 +1,5 @@
+C:\Users\Administrator\AppData\Local\Programs\Python\Python38\Lib\site-packages\tabula/tabula-1.0.4-jar-with-dependencies.jar;./tabula/
+
+C:/Users/Administrator/AppData/Local/Programs/Python/Python38/Lib/site-packages/tabula/tabula-1.0.4-jar-with-dependencies.jar;./tabula/
+
+pyinstaller --onefile --add-binary "C:/Users/Administrator/..." scrap.py

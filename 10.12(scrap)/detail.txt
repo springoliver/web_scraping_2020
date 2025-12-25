@@ -1,0 +1,49 @@
+
+
+id_rsa_ionatan (3)
+Host kmt
+HostName 85.10.200.240
+Port 9898
+User kometa
+
+id_rsa_ionatan (5).pub
+Here is the password from root: pioE089
+just
+su -
+and enter the password
+My application is located in
+/usr/share/nginx/html/lkometa/public/build
+
+http://lkmt.kometa-pacs.info/build/
+This is over node backend, at a different location on the same server
+
+https://react.kometa-pacs.info/
+
+
+
+
+--------------------------------2--------------------------------------------------
+
+Hi,
+kindly check my feedback regarding WordPress themes and plugins development i hope you will be satisfied have 5+ years of dedicated WP Experience .
+
+Will start right now and would love to work in long relation after proving communication and quality Thanks!
+
+Please check recent jobs thanks .
+
+http://corporatenew.kinsta.com/
+http://boom.properties
+http://convenientmd.com/
+http://www.medednow.com/
+http://www.chameleoncoldbrew.com/
+
+I look forward to receiving your humble response, Thanks!
+
+Details
+
+Hi I need someone with high coding skills to fix some small issues. Javascript, PHP, MySQL, Wordpress, css skills required for long term work. Good communication is important.
+
+1st project is small. And if you make it correctly and quick, then I will give more and bigger project in the future.
+
+I need it done asap, it should not take much time, cause it is a small project.
+

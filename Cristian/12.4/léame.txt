@@ -1,0 +1,5 @@
+primero, guarda todos los archivos pdf en una carpeta.
+segundo, en "Inputpath" ingresa la ruta de la carpeta o usa el botón "...".
+tercero, en "Ruta de salida" ingresa la ruta de la carpeta de guardar o usa el botón "...".
+cuarto, haga clic en el botón "Inicio".
+atención: debe ingresar solo la ruta del archivo.
